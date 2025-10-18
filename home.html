@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex55_Huynh Quoc Long</title>
+    <style>
+            #main {
+            width: 20%;
+            margin: auto;
+            border: 1px solid rgb(50, 103, 121);
+            box-shadow: 0 0 5px rgb(54, 145, 175);
+        }
+        .row {
+            border: 1px solid #ddd;
+        }
+        input {
+            width: 95%;
+            border: none;
+            padding: 5px;
+        }
+        table {
+            width: 100%;
+        }
+        input:hover {
+            box-shadow: 0 0 5px rgb(54, 145, 175);
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <table>
+            <tr>
+                <td class="row">Hệ số a:</td>
+                <td class="row"><input type="text" id="a"></td>
+            </tr>
+            <tr>
+                <td class="row">Hệ số b:</td>
+                <td class="row"><input type="text" id="b"></td>
+            </tr>
+            <tr>
+                <td class="row">Hệ số c:</td>
+                <td class="row"><input type="text" id="c"></td>
+            </tr>
+            <tr>
+                <td class="row" colspan="2">
+                    <button onclick="giaiPT()">Giải</button>
+                    <button onclick="tiepTuc()">Tiếp</button></td>
+            </tr>
+            <tr>
+                <td class="row">Kết quả:</td>
+                <td class="row"><input type="text" id="result"></td>
+            </tr>
+        </table>
+    </div>
+
+    <script src="./js/function.js"></script>
+</body>
+</html>
